@@ -1,0 +1,77 @@
+✅ Firecrawl scraped 14769 chars
+📦 brandData built — headline: "Newlife Prayer Center & Church"
+🔍 === FIRECRAWL EXTRACTION END ===
+
+🤖 === GEMINI SCRIPT GENERATION START ===
+🔄 Trying Gemini model: gemini-2.0-flash-lite (attempt 1)
+⏳ Rate limited on gemini-2.0-flash-lite, waiting 54s before retry…
+🔄 Trying Gemini model: gemini-2.0-flash-lite (attempt 2)
+⏳ Rate limited on gemini-2.0-flash-lite, waiting 59s before retry…
+🔄 Trying Gemini model: gemini-2.0-flash-lite (attempt 3)
+⏳ Rate limited on gemini-2.0-flash-lite, waiting 59s before retry…
+🔄 Trying Gemini model: gemini-2.0-flash (attempt 1)
+⏳ Rate limited on gemini-2.0-flash, waiting 59s before retry…
+🔄 Trying Gemini model: gemini-2.0-flash (attempt 2)
+⏳ Rate limited on gemini-2.0-flash, waiting 59s before retry…
+🔄 Trying Gemini model: gemini-2.0-flash (attempt 3)
+⏳ Rate limited on gemini-2.0-flash, waiting 59s before retry…
+🔄 Trying Gemini model: gemini-1.5-flash-latest (attempt 1)
+⚠️ Model gemini-1.5-flash-latest not found on this API key — skipping
+🔄 Trying Gemini model: gemini-1.5-pro-latest (attempt 1)
+⚠️ Model gemini-1.5-pro-latest not found on this API key — skipping
+⚠️ All Gemini models failed — using content-aware fallback scripts
+🤖 === GEMINI SCRIPT GENERATION END ===
+
+ POST /api/generate 200 in 6.1min (next.js: 139ms, application-code: 6.1min)
+
+🎬 === VIDEO GENERATION START ===
+📌 URL: https://newlifeprayercenterandchurch.org/
+🎭 Variant: logical
+📐 Formats: 16:9, 9:16
+✅ Video record created with ID: 0fce6f5f-8d4d-4bc7-9a1a-4162b74613fa
+
+🏭 === PIPELINE START for video 0fce6f5f-8d4d-4bc7-9a1a-4162b74613fa ===
+🎤 Skipping voice clone (disabled or missing configuration)
+ POST /api/generate 202 in 5.1s (next.js: 8ms, application-code: 5.1s)
+📊 Progress: 25% - Voice generation complete
+🎬 Starting video synthesis...
+🎬 Trying Google Veo...
+❌ Veo endpoint https://generativelanguage.googleapis.com/v1/models/veo-2.0-generate-001:predictLongRunning returned 404:
+❌ Veo endpoint https://generativelanguage.googleapis.com/v1beta/models/veo-3.0-generate-preview:predictLongRunning returned 404: {
+  "error": {
+    "code": 404,
+    "message": "models/veo-3.0-generate-preview is not found for API version v1beta, or is not supported for predictLo
+🔄 Trying Runway Gen-3...
+ GET /api/generate?videoId=0fce6f5f-8d4d-4bc7-9a1a-4162b74613fa 200 in 3.4s (next.js: 6ms, application-code: 3.4s)
+❌ Runway returned 400: {"error":"`ratio` must be one of: 768:1280, 1280:768.","docUrl":"https://docs.dev.runwayml.com/api"}
+⚠️ Both Veo and Runway unavailable — using image/HTML fallback in Shotstack
+📊 Progress: 55% - Video synthesis complete
+🎬 Assembling final video with Shotstack...
+   Formats to generate: 16:9, 9:16
+   Processing format: 16:9
+   ⏳ Shotstack render started: 104876db-4797-4b6d-b7e7-d1d241ba0261
+ GET /api/generate?videoId=0fce6f5f-8d4d-4bc7-9a1a-4162b74613fa 200 in 271ms (next.js: 6ms, application-code: 266ms)
+ GET /api/generate?videoId=0fce6f5f-8d4d-4bc7-9a1a-4162b74613fa 200 in 2.2s (next.js: 6ms, application-code: 2.2s)
+ GET /api/generate?videoId=0fce6f5f-8d4d-4bc7-9a1a-4162b74613fa 200 in 254ms (next.js: 10ms, application-code: 244ms)
+   ✅ 16:9 ready: https://shotstack-api-v1-output.s3-ap-southeast-2.amazonaws.com/uiyh0wikjv/104876db-4797-4b6d-b7e7-d1d241ba0261.mp4
+   Processing format: 9:16
+   ⏳ Shotstack render started: 771aab84-768f-4f29-9fe1-38b5936f5838
+ GET /api/generate?videoId=0fce6f5f-8d4d-4bc7-9a1a-4162b74613fa 200 in 239ms (next.js: 4ms, application-code: 235ms)
+ GET /api/generate?videoId=0fce6f5f-8d4d-4bc7-9a1a-4162b74613fa 200 in 278ms (next.js: 12ms, application-code: 267ms)
+ GET /api/generate?videoId=0fce6f5f-8d4d-4bc7-9a1a-4162b74613fa 200 in 268ms (next.js: 13ms, application-code: 255ms)
+ GET /api/generate?videoId=0fce6f5f-8d4d-4bc7-9a1a-4162b74613fa 200 in 252ms (next.js: 9ms, application-code: 243ms)
+   ✅ 9:16 ready: https://shotstack-api-v1-output.s3-ap-southeast-2.amazonaws.com/uiyh0wikjv/771aab84-768f-4f29-9fe1-38b5936f5838.mp4
+📊 Progress: 90% - Assembly complete
+🤖 Generating HeyGen avatar...
+⚠️ HeyGen returned 400
+💰 Deducting 30 credits from user a4321ff7-9c82-4183-a89c-047dd5131d37
+✅ Video 0fce6f5f-8d4d-4bc7-9a1a-4162b74613fa marked as READY
+📊 Final formats: {"16:9":"https://shotstack-api-v1-output.s3-ap-southeast-2.amazonaws.com/uiyh0wikjv/104876db-4797-4b6d-b7e7-d1d241ba0261.mp4","9:16":"https://shotstack-api-v1-output.s3-ap-southeast-2.amazonaws.com/uiyh0wikjv/771aab84-768f-4f29-9fe1-38b5936f5838.mp4"}
+🏭 === PIPELINE COMPLETE for video 0fce6f5f-8d4d-4bc7-9a1a-4162b74613fa ===
+
+ GET /api/generate?videoId=0fce6f5f-8d4d-4bc7-9a1a-4162b74613fa 200 in 292ms (next.js: 12ms, application-code: 280ms)
+
+
+
+
+ API/ROUTES.TSX

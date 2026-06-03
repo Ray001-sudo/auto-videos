@@ -1,0 +1,29 @@
+import 'next-auth'
+import 'next-auth/jwt'
+
+declare module 'next-auth' {
+  interface Session {
+    user: {
+      id: string
+      name?: string | null
+      email?: string | null
+      image?: string | null
+      plan: string
+      creditsUsed: number
+    }
+  }
+
+  interface User {
+    id: string
+    plan?: string
+    creditsUsed?: number
+  }
+}
+
+declare module 'next-auth/jwt' {
+  interface JWT {
+    userId?: string
+    plan?: string
+    creditsUsed?: number
+  }
+}
